@@ -1,6 +1,6 @@
 import React, { useRef, useEffect, useState } from 'react';
 import { FontAwesomeIcon } from '@fortawesome/react-fontawesome';
-import { faWhatsapp, faFacebook, faInstagram } from '@fortawesome/free-brands-svg-icons';
+import { faWhatsapp, faFacebook } from '@fortawesome/free-brands-svg-icons';
 import { faEnvelope, faBars, faTimes } from '@fortawesome/free-solid-svg-icons';
 import TypingEffect from './TypingEffect';
 import { useLanguage } from '../context/LanguageContext';
@@ -373,9 +373,6 @@ const HomePage = () => {
                         <div className="footer-bottom">
                             <p>{t('footerCopyright')}</p>
                             <div className="social-icons">
-                                <a href="https://www.instagram.com/agua_viva_ip" target="_blank" rel="noopener noreferrer">
-                                    <FontAwesomeIcon className="instagram" icon={faInstagram} size="2x" />
-                                </a>
                                 <a href="https://www.facebook.com/aguavivaosgr7/" target="_blank" rel="noopener noreferrer">
                                     <FontAwesomeIcon className="facebook" icon={faFacebook} size="2x" />
                                 </a>
