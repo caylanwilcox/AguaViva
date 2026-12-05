@@ -1,6 +1,6 @@
 import React, { useRef, useEffect, useState } from 'react';
 import { FontAwesomeIcon } from '@fortawesome/react-fontawesome';
-import { faFacebook } from '@fortawesome/free-brands-svg-icons';
+import { faWhatsapp, faFacebook } from '@fortawesome/free-brands-svg-icons';
 import { faEnvelope, faBars, faTimes } from '@fortawesome/free-solid-svg-icons';
 import TypingEffect from './TypingEffect';
 import { useLanguage } from '../context/LanguageContext';
@@ -134,9 +134,9 @@ const HomePage = () => {
                                 {t('heroSubtitle')}
                             </p>
                             <div className="hero-cta-container">
-                                <a href="tel:+16306868599" className="hero-cta-primary">
-                                    <FontAwesomeIcon icon={faPhone} className="hero-cta-icon" />
-                                    {t('heroCall')}
+                                <a href="https://wa.me/16307151898" target="_blank" rel="noopener noreferrer" className="hero-cta-primary">
+                                    <FontAwesomeIcon icon={faWhatsapp} className="hero-cta-icon" />
+                                    {t('heroWhatsapp')}
                                 </a>
                                 <a href="mailto:ayuda@fuegodevidausa.org" className="hero-cta-secondary">
                                     <FontAwesomeIcon icon={faEnvelope} className="hero-cta-icon" />
@@ -347,6 +347,13 @@ const HomePage = () => {
                         <div className="footer-content">
                             <h2>{t('footerTitle')}</h2>
                             <div className="contacts">
+                                <a href="https://wa.me/16307151898" target="_blank" rel="noopener noreferrer" className="contact-link">
+                                    <div className="contact">
+                                        <FontAwesomeIcon className="icon" icon={faWhatsapp} size="4x" />
+                                        <span>{t('footerWhatsapp')}</span>
+                                        <p>{t('footerWhatsappText')}</p>
+                                    </div>
+                                </a>
                                 <a href="tel:+16306868599" className="contact-link">
                                     <div className="contact">
                                         <FontAwesomeIcon className="icon" icon={faPhone} size="4x" />
