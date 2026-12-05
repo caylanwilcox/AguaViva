@@ -60,13 +60,6 @@ const HomePage = () => {
         }
     }, []);
 
-    const handleScroll = () => {
-        const scrollY = window.scrollY || window.pageYOffset;
-        if (imgRef.current) {
-            imgRef.current.style.transform = `translateY(-${scrollY * 0.05}px) translateX(-50%)`;
-        }
-    };
-
     useEffect(() => {
         const observer = new IntersectionObserver((entries) => {
             entries.forEach(entry => {

@@ -2,7 +2,6 @@ import React, { useEffect, useState } from 'react';
 
 const TypingEffect = ({ texts, speed, pause, loop }) => {
     const [currentText, setCurrentText] = useState('');
-    const [currentIndex, setCurrentIndex] = useState(0);
     const [isDeleting, setIsDeleting] = useState(false);
     const [textIndex, setTextIndex] = useState(0);
 
