@@ -1,6 +1,6 @@
 import React, { useRef, useEffect, useState } from 'react';
 import { FontAwesomeIcon } from '@fortawesome/react-fontawesome';
-import { faWhatsapp, faFacebook } from '@fortawesome/free-brands-svg-icons';
+import { faFacebook } from '@fortawesome/free-brands-svg-icons';
 import { faEnvelope, faBars, faTimes } from '@fortawesome/free-solid-svg-icons';
 import TypingEffect from './TypingEffect';
 import { useLanguage } from '../context/LanguageContext';
@@ -134,9 +134,9 @@ const HomePage = () => {
                                 {t('heroSubtitle')}
                             </p>
                             <div className="hero-cta-container">
-                                <a href="tel:+1(779)248-1169" className="hero-cta-primary">
-                                    <FontAwesomeIcon icon={faWhatsapp} className="hero-cta-icon" />
-                                    {t('heroWhatsapp')}
+                                <a href="tel:+16306868599" className="hero-cta-primary">
+                                    <FontAwesomeIcon icon={faPhone} className="hero-cta-icon" />
+                                    {t('heroCall')}
                                 </a>
                                 <a href="mailto:ayuda@fuegodevidausa.org" className="hero-cta-secondary">
                                     <FontAwesomeIcon icon={faEnvelope} className="hero-cta-icon" />
@@ -338,7 +338,7 @@ const HomePage = () => {
                                         />
                                     </h1>
                                     <p>{t('expDescription')}</p>
-                                    <a href="tel:+6306868879" className='learn-more-buton'>{t('expStart')}</a>
+                                    <a href="tel:+16306868599" className='learn-more-buton'>{t('expStart')}</a>
                                 </div>
                             </div>
                         </section>
@@ -347,11 +347,11 @@ const HomePage = () => {
                         <div className="footer-content">
                             <h2>{t('footerTitle')}</h2>
                             <div className="contacts">
-                                <a href="tel:+1(779)248-1169" className="contact-link">
+                                <a href="tel:+16306868599" className="contact-link">
                                     <div className="contact">
-                                        <FontAwesomeIcon className="icon" icon={faWhatsapp} size="4x" />
-                                        <span>{t('footerWhatsapp')}</span>
-                                        <p>{t('footerWhatsappText')}</p>
+                                        <FontAwesomeIcon className="icon" icon={faPhone} size="4x" />
+                                        <span>{t('footerPhone')}</span>
+                                        <p>{t('footerPhoneText')}</p>
                                     </div>
                                 </a>
                                 <div className="contact">
@@ -366,10 +366,10 @@ const HomePage = () => {
                         <div className="footer-bottom">
                             <p>{t('footerCopyright')}</p>
                             <div className="social-icons">
-                                <a href="https://www.facebook.com/aguavivaosgr7/" target="_blank" rel="noopener noreferrer">
+                                <a href="https://www.facebook.com/share/1H5bD25BVT/" target="_blank" rel="noopener noreferrer">
                                     <FontAwesomeIcon className="facebook" icon={faFacebook} size="2x" />
                                 </a>
-                                <a href="tel:630-686-8879" rel="noopener noreferrer">
+                                <a href="tel:+16306868599" rel="noopener noreferrer">
                                     <FontAwesomeIcon className="phone-icon" icon={faPhone} />
                                 </a>
                             </div>
